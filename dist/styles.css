@@ -511,3 +511,5 @@ body:not([data-page=dashboard]) .page-heading{display:none!important}
 .mobile-navigation nav a>.menu-page-label{display:none!important}
 @media(min-width:981px){.mobile-navigation nav a>.menu-page-label{display:inline!important}}
 @media(min-width:1600px){.mobile-navigation{max-width:1700px;margin-inline:auto}}
+body[data-page] #dashboard-context-row>#dashboard-bills{grid-column:1/-1;grid-row:2;justify-self:start;margin-top:12px}
+#dashboard-bills[hidden]{display:none}
